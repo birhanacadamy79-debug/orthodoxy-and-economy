@@ -536,6 +536,15 @@ export default function App() {
               </button>
             </div>
           </div>
+
+          <div className="border-t border-white/12 bg-black/15">
+            <div className="max-w-[1440px] mx-auto px-5 sm:px-8 py-3.5 flex flex-wrap items-center justify-center sm:justify-between gap-2 text-xs text-white/75">
+              <span>{coverMetadata.englishTitle}</span>
+              <span className="font-semibold tracking-wide text-[#FDE68A]">
+                Powered by Engineer Andualem
+              </span>
+            </div>
+          </div>
         </footer>
 
         {/* Mobile Slide-Over TOC Drawer */}

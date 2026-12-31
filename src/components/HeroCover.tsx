@@ -63,7 +63,7 @@ export function HeroCover({ onStartReading, onOpenSearch, onNavigate }: HeroCove
               {coverMetadata.englishTitle}
             </span>
             <span aria-hidden="true">·</span>
-            <span className="text-[#0F6B5B] font-semibold">ማስተር ፕሮፖዛል</span>
+            <span className="text-[#0F6B5B] font-semibold">ማስተር ፕሮፖዛል · አዘጋጅ፡ እንዳዓለም</span>
             <span aria-hidden="true">·</span>
             <span>ታኅሣሥ 2019 ዓ.ም (ዲሴምበር 2026)</span>
           </div>
